@@ -16,7 +16,11 @@ The internship provides practical experience in working with datasets, solving a
 [View Task 1 Project](SWYNET_Data_Cleaning_Preparation/README.md)
 
 ### Task 2: Exploratory Data Analysis
-*To be completed.*
+- Dataset: UCI Online Retail Dataset
+- Tools: Python, Pandas, NumPy, Matplotlib and Seaborn
+- Focus: Analysing sales performance, transaction patterns, customer purchasing behaviour, and product performance to identify trends, patterns, anomalies, and business insights.
+
+[View Task 2 Project](SWYNET_EDA/README.md)
 
 ### Task 3: Interactive Dashboard
 *To be completed.*
@@ -29,6 +33,10 @@ The internship provides practical experience in working with datasets, solving a
 - Microsoft Excel
 - SQL
 - Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
 - Power BI
 
 ## About the Internship
