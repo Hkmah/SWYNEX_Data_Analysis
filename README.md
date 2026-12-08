@@ -20,7 +20,7 @@ The internship provides practical experience in working with datasets, solving a
 - Tools: Python, Pandas, NumPy, Matplotlib and Seaborn
 - Focus: Analysing sales performance, transaction patterns, customer purchasing behaviour, and product performance to identify trends, patterns, anomalies, and business insights.
 
-[View Task 2 Project](SWYNEX_Exploaratory_Data_Analysis/README.md)
+[View Task 2 Project](SWYNEX_Exploratory_Data_Analysis/README.md)
 
 ### Task 3: Interactive Dashboard
 *To be completed.*
