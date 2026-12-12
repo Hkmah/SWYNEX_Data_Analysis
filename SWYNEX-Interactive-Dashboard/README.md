@@ -50,5 +50,15 @@ The dashboard includes:
 - Power BI dashboard (`.pbix`)
 - Dashboard screenshots (`.png`)
 
+## Dashboard Preview
+
+### Page 1: Sales Performance Overview
+
+![Sales Performance Overview](Sales_Performance_Overview.png)
+
+### Page 2: Product & Customer Analysis
+
+![Product and Customer Analysis](Product_Customer_Analysis.png)
+
 ### What I Learned
 This task strengthened my understanding of Power BI, DAX measures, visual-level filtering, interactive slicers, and dashboard design. It also helped me understand how exploratory data analysis can be translated into an interactive business intelligence report.
