@@ -60,12 +60,53 @@ The internship provides practical experience in working with datasets, solving a
 [View Task 3 Project](SWYNEX-Interactive-Dashboard/README.md)
 
 ### Task 4: Final Data Analytics Project
-*To be completed.*
+
+**Project:** Online Retail Data Analysis and Business Insights  
+**Dataset:** UCI Online Retail Dataset  
+**Tools:** Microsoft Excel, Python, Pandas, NumPy, Matplotlib, Seaborn and Power BI
+
+**Project Overview:**
+
+This final project brings together the data cleaning, exploratory data analysis, and dashboard development activities completed throughout the SWYNEX Technologies Data Analyst Internship.
+
+The project involved analysing the UCI Online Retail dataset to understand the retailer's sales performance, customer purchasing behaviour, product performance, and transaction patterns. The objective was to transform raw transactional data into meaningful insights that can support business understanding and decision-making.
+
+**Project Workflow:**
+
+1. **Data Cleaning and Preparation – Microsoft Excel:** Identified and removed duplicate records, investigated missing values, reviewed inconsistent descriptions, and examined unusual numerical values.
+
+2. **Exploratory Data Analysis – Python:** Used Python and its data analysis libraries to explore transaction patterns, revenue performance, customer behaviour, and product performance. This included identifying trends, anomalies, and key business findings.
+
+3. **Interactive Dashboard Development – Power BI:** Developed a two-page interactive dashboard to present sales performance, product performance, and customer insights, with country and date-range filters.
+
+**Key Business Findings:**
+
+- Regular transactions generated approximately **£10.63 million** in revenue.
+- The dataset contained approximately **20.73K unique regular transaction invoices**.
+- The United Kingdom contributed approximately **£8.99 million** in revenue, making it the largest revenue-generating country.
+- November 2011 recorded the highest monthly regular transaction revenue.
+- The top 10 identified customers contributed approximately **14.46%** of regular transaction revenue.
+
+**Project Deliverables:**
+
+- Cleaned dataset and documentation.
+- Python notebook containing exploratory data analysis.
+- Interactive Power BI dashboard.
+- Summary of key findings and business insights.
+
+**Project Resources:**
+
+- [View Task 1: Data Cleaning and Preparation](../SWYNEX_Data_Cleaning_Preparation/README.md)
+- [View Task 2: Exploratory Data Analysis](../SWYNEX_Exploratory_Data_Analysis/README.md)
+- [View Task 3: Interactive Dashboard](../SWYNEX-Interactive-Dashboard/README.md)
+
+**Conclusion:**
+
+This project demonstrates the application of the data analytics workflow, from data preparation and exploration to visualisation and insight communication. It strengthened my practical understanding of using data analytics tools to investigate business problems and present findings in a meaningful way.
 
 ## Tools and Technologies
 
 - Microsoft Excel
-- SQL
 - Python
 - Pandas
 - NumPy
@@ -79,4 +120,4 @@ The internship provides practical experience in working with datasets, solving a
 
 **Role:** Data Analyst Intern
 
-This repository will be updated as I progress through the internship tasks.
+Completed
