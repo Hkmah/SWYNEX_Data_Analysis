@@ -245,6 +245,9 @@ The complete internship work is organised into the following project folders:
 
 ```text
 SWYNEX_Data_Analysis/
+├── Online Retail Cleaned.xlsx
+├── Online Retail.xlsx
+├── README.md
 │
 ├── SWYNEX_Data_Cleaning_Preparation/
 │   └── README.md
